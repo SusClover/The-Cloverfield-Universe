@@ -1,0 +1,126 @@
+{
+    "name": "Shatter Blink Speedster",
+    "icon": "minecraft:wither_skull",
+
+    "abilities": {
+        "super_speed": {
+            "type": "palladium:attribute_modifier",
+
+            "properties": {
+                "title": "Hyper Speed",
+                "icon": "minecraft:diamond_boots",
+                "description": "Trancend the limits of human speed!",
+                "color": "orange"
+            },
+
+            "modifiers": [
+                {
+                    "attribute": "minecraft:movement_speed",
+                    "amount": 1.0,
+                    "operation": "add_multiplied_base"
+                }
+            ],
+
+            "state": {
+                "enabling": {
+                    "type": "palladium:key_bind",
+                    "behaviour": "toggle"
+                }
+            }
+        },
+        "enhanced_jump": {
+            "type": "palladium:attribute_modifier",
+
+            "properties":{
+                "title": "Super Jump",
+                "icon": "minecraft:netherite_boots",
+                "description": " Leap into the heavens beyond comprehension!",
+                "color": "white"
+            },
+
+            "modifiers": [
+            {
+                "attribute": "minecraft:jump_strength",
+                "amount": 20.0,
+                "operation": "add_multiplied_base"
+            }
+            ],
+
+            "state": {
+                "enabling": [
+                    {
+                        "type": "palladium:crouching"
+                    }
+                ]
+            }
+        },
+
+"speed_burst": {
+  "type": "palladium:action",
+
+  "properties": {
+    "title": "Speed Burst",
+    "icon": "minecraft:feather",
+    "description": "Burst forward at incredible speed!",
+    "color": "yellow"
+  },
+
+  "first_tick_action": {
+    "type": "palladium:dash",
+    "velocity_modifier": 10.0
+  },
+
+  "state": {
+    "enabling": {
+      "type": "palladium:key_bind",
+      "behaviour": "activation",
+      "cooldown": 20
+    }
+  }
+},
+"free_flight": {
+  "type": "palladium:flight",
+
+  "properties": {
+    "title": "Free Flight",
+    "icon": "minecraft:elytra",
+    "description": "Fly freely through the skies!",
+    "color": "light_blue"
+  },
+
+  "flight_type": "cloverfield:free_flight",
+
+  "state": {
+    "enabling": {
+      "type": "palladium:key_bind",
+      "behaviour": "toggle"
+    }
+  }
+},
+"heavens_wrath": {
+  "type": "argon:lightning_strikes",
+
+  "properties": {
+    "title": "Heaven's Wrath",
+    "icon": "minecraft:lightning_rod",
+    "description": "Designate a location for orbital bombardment.",
+    "color": "yellow"
+  },
+
+  "target": "look",
+  "look_range": 64,
+  "strikes": 1,
+  "damage": 0,
+  "damage_radius": 0,
+
+  "state": {
+    "enabling": {
+      "type": "palladium:key_bind",
+      "behaviour": "activation"
+    }
+  }
+}
+
+
+    }
+}

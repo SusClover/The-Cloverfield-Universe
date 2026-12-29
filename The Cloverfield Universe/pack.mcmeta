@@ -1,0 +1,10 @@
+
+{
+  "addonpack": {
+    "id": "the_cloverfield_universe",
+    "version": "1.0.0",
+    "description": "The Cloverfield Universe - Custom superhero additions for Palladium.",
+    "min_format": [2, 0],
+    "max_format": [2, 0]
+  }
+}

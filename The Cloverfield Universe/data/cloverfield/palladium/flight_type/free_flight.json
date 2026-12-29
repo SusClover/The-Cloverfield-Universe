@@ -1,0 +1,7 @@
+{
+  "type": "argon:free_flight",
+  "profile": "natural",
+  "speed": 1.5,
+  "sprint_speed": 3.0,
+  "enable_orientation_hold": true
+}
